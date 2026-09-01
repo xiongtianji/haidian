@@ -28,6 +28,8 @@
         "submissions/xiongtianji/jingzhang-ai-spine/assets/figures/mobility-bluegreen.png",
         "submissions/xiongtianji/jingzhang-ai-spine/assets/figures/site-overview.en.png",
         "submissions/xiongtianji/jingzhang-ai-spine/assets/figures/site-overview.png",
+        "submissions/xiongtianji/jingzhang-ai-spine/assets/figures/synergy.en.png",
+        "submissions/xiongtianji/jingzhang-ai-spine/assets/figures/synergy.png",
         "submissions/xiongtianji/jingzhang-ai-spine/assumptions.json",
         "submissions/xiongtianji/jingzhang-ai-spine/compliance_matrix.json",
         "submissions/xiongtianji/jingzhang-ai-spine/design_depth_matrix.json",
@@ -61,7 +63,7 @@
       "ai_package_stages": {
         "submissions/xiongtianji/jingzhang-ai-spine": "formal"
       },
-      "total_bytes": 3121919,
+      "total_bytes": 5201623,
       "maintainer_bypass": false
     },
     "stderr": ""

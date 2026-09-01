@@ -90,7 +90,7 @@ The task book requires a response to the "five major functions" and the "three z
 
 - **Five major functions ↔ spatial anchors**: AI R&D innovation (Zhongzhi Park / intelligence-blue band); industry services & commerce (Dazhongsi / intelligence-blue band); public space & blue-green (Jing-Zhang Heritage Park spine); talent living & translation (Origin Community / warm-gray band); international exchange & exhibition (Dazhongsi international roadshow + Global AI Week).
 - **Synergy loop**: university origination → open-source collaboration (Origin Community) → enterprise translation (Zhongzhi Park / Dazhongsi) → public experience (Heritage Park spine) → international dissemination (AI Week) → return flow of talent and capital. This loop is locatable in [data:geometry/land_use.geojson#LU-001] and [data:geometry/phasing.geojson#PHASE-001].
-- Synergy diagram: see `assets/figures/land-use-structure.png` (redrawn, with geographic base, scale bar, and orientation).
+- Synergy diagram: see `assets/figures/land-use-structure.png` (redrawn, with geographic base, scale bar, and orientation). The **spatial–industry relations and synergy loop** of the three zones / two wings are shown in a dedicated figure `assets/figures/synergy.png`: the left column lists the three work tiers (overarching / overall-design / key-area), the top and bottom are the innovation-source wing and industry-translation wing, the center shows the five function anchors, and the right side shows the loop "university sourcing -> OSS collab -> firm translation -> public experience -> intl broadcast -> talent/capital回流".
 
 ## Regional Innovation Synergy Mechanism (agent.1)
 
